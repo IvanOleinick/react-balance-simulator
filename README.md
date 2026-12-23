@@ -1,12 +1,14 @@
-# React + Vite
+# React Balance Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This React exercise uses a simulated balance to show how a state store works. The [store](src/redux/createStore.js) implements `getState`, `dispatch` and `subscribe` in plain JavaScript.
 
-Currently, two official plugins are available:
+Start at zero, deposit 50 and withdraw 20. The balance becomes 30. Try withdrawing 40 and the [reducer](src/reducer/accountReducer.js) keeps the balance at 30. Use positive amounts for this exercise.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
 
-## Expanding the ESLint configuration
+With Node.js 22.20 and npm, run these commands from the project root and open the local URL printed by Vite.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+npm ci
+npm run dev
+```
